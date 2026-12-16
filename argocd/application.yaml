@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://git.cs.put.poznan.pl/<użytkownik>/zsr-gitops.git
+    repoURL: git@github.com:dysnomya/zsr-gitops.git
     targetRevision: main
     path: apps/demo
   destination:
